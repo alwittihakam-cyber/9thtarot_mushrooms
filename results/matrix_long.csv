@@ -1,4 +1,5 @@
 class,species_id,substrate_id,best_level,outcome,conflict,n_claims_in_class,n_claims_all,best_level_claims,lower_level_claims,dimensions,other_evidence,sources
+culinary,shiitake,konara,4,good,,1,3,EV0154,,sensory,fruiting,IBARAKI-GUIDE;PROJECT-FRL
 culinary,shiitake,log-generic,2,marginal,yes,2,2,EV0136;EV0137,,taste-5'-GMP;taste-umami,,TABATA-2006
 culinary,maitake,log-generic,2,excellent,,2,2,EV0138;EV0139,,taste-5'-GMP;taste-umami,,TABATA-2004
 culinary,hiratake,castanea,1,excellent,,1,2,EV0151,,nutrition,fruiting,SARIYER-2023
@@ -11,7 +12,7 @@ potency,reishi,log-generic,2,excellent,,3,3,EV0144;EV0145;EV0146,,antioxidant;po
 potency,kikurage,bamboo-sawdust,2,good,,1,2,EV0150,,polysaccharides,fruiting,WANG-2025
 potency,cordyceps-militaris,silkworm-pupae,1,poor,,1,2,EV0113,,cordycepin,fruiting,TURK-2022
 potency,cordyceps-militaris,beetle-larvae,1,excellent,,1,2,EV0112,,cordycepin,fruiting,TURK-2022
-fruiting,shiitake,konara,3,excellent,,2,2,EV0001,EV0123,fruiting,,IBARAKI-GUIDE;PROJECT-FRL
+fruiting,shiitake,konara,3,excellent,,2,3,EV0001,EV0123,fruiting,culinary,IBARAKI-GUIDE;PROJECT-FRL
 fruiting,shiitake,kunugi,3,excellent,,1,1,EV0002,,fruiting,,IBARAKI-GUIDE
 fruiting,shiitake,quercus-deciduous-other,2,excellent,,1,1,EV0088,,fruiting,,FREY-2020
 fruiting,shiitake,castanopsis,2,good,,1,1,EV0042,,fruiting,,AICHI-NAKAI

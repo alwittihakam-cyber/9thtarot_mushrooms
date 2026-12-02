@@ -61,6 +61,14 @@ What follows for interpretation:
 * "Adapted to carrot" is a hypothesis. It can be tested by growing the **carrot-selected clone** and the **original kit strain** side by side on carrot and comparing colonisation, fruiting, taste and potency. That comparison is now in P02 (§6b).
 * **Record for every bed:** inoculum type (kit / slurry / LC), the source fruit body for each slurry or culture (photo, date, bed), spore print or slurry density if measured, and the generation number (kit = G0, first slurry from carrot-grown caps = G1, …). Use `events.csv`, and keep one spore print or tissue sample from each source fruit body.
 
+## 2026-12-02: first slurry round (G1) from a single cap
+
+* **What was done.** The cap of the **largest** carrot-grown fruit body was cut off and made into a spore slurry, which was poured over the carrot bed.
+* **Aim.** To let that fruit body's genetics spread through the patch and adapt, over generations, to carrot instead of the sawdust the kit strain was bred on.
+* **Grower's choice.** Natural selection over several generations, **not cloning**. No line will be locked in (tissue clone or liquid culture) for a few generations, since this is the first year.
+* **Genetics, for the record.** All spores from one cap come from one parent, the kit's dikaryon, so G1 holds **new combinations of the kit strain's own genes**, not new genes. *P. eryngii* is tetrapolar, so only about a quarter of sibling spore pairs are mating-compatible. Selection acts each round through which caps the grower chooses to supply the next slurry. Here the choice was **largest cap**, so size is the trait being selected; taste is not selected unless it is scored too.
+* **Record:** G1 = slurry from the largest cap, poured on the bed, 2026-12-02 (date reported). Keep a spore print from each parent cap if possible.
+
 ## What it does and does not show
 
 * **It shows** that eringi can complete fruiting outdoors from kit pieces buried with fresh carrot under a straw and leaf casing. That matters, because Aichi's attempt to grow eringi on six kinds of log gave no fruit (EV0032–EV0037).

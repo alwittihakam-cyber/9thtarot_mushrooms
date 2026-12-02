@@ -95,5 +95,6 @@ Tag `prereg/P02-v1` and register on OSF before inoculation.
 
 | Date | Deviation | Reason |
 |---|---|---|
+| 2026-12-02 | Grower poured a G1 slurry from the largest cap onto the carrot bed and prefers several natural generations before fixing any line. §6b (clone vs G0) is deferred until the grower chooses to fix a line. | Grower's preference; no P02 data affected |
 | 2026-11-19 | Grower switched own carrot beds to spore slurry via watering globes, liquid culture to follow. Added §6b (carrot-selected clone vs G0 kit strain). Main arms keep kit pieces. | Method change in the pilot; recorded before any P02 data |
 | 2026-11-19 | Rebuilt around culinary quality and potency, using the grower's "meatier" note as the hypothesis; yield removed | Project priorities, set before any data |

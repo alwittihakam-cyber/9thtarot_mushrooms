@@ -6,9 +6,9 @@ Each species–substrate pairing in the Log Yard Plan v2, checked against the ev
 |---|---|---|---|
 | contradicted | 0 | 1 | 1 |
 | mixed evidence | 0 | 0 | 1 |
-| no evidence | 41 | 40 | 23 |
+| no evidence | 40 | 40 | 23 |
 | hypothesis only | 0 | 0 | 5 |
-| project pilot only | 1 | 0 | 1 |
+| project pilot only | 2 | 0 | 1 |
 | supported | 0 | 1 | 11 |
 
 `log_vs_sawdust_evidence` reports studies on log culture in general (wood not named) for that species. It says log culture affects quality; it says nothing about which wood.
@@ -52,7 +52,7 @@ Each species–substrate pairing in the Log Yard Plan v2, checked against the ev
 | Mukitake | Cherry | now | no evidence | no evidence | supported | E3 |  |
 | Nameko | Cherry | now | no evidence | no evidence | supported | E2 | culinary: excellent E2 |
 | Shaggy ink cap | Sawdust / agri-residue mix with casing | now | no evidence | no evidence | supported | E2 |  |
-| Shiitake | Konara oak | now | no evidence | no evidence | supported | E3 | culinary: marginal (mixed) E2 |
+| Shiitake | Konara oak | now | project pilot only | no evidence | supported | E3 | culinary: marginal (mixed) E2 |
 | Golden oyster | Elm | later | no evidence | no evidence | supported | E3 |  |
 | Kuritake (brick cap) | Sawtooth oak | later | no evidence | no evidence | supported | E3 |  |
 | Nameko | Beech | later | no evidence | no evidence | supported | E2 | culinary: excellent E2 |

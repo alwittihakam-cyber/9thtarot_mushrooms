@@ -6,7 +6,7 @@ Growers choose a log species for each mushroom by tradition, supplier advice or 
 
 The farm sells on **culinary quality** and **chemical potency** (β-glucan, ergothioneine, triterpenes, cordycepin and so on), not on volume. So those are the outcomes here. Yield is not measured; published production data is used only to ask whether a species fruits on a wood at all.
 
-* **153 claims** about 20 cultivated species on 56 substrates, from 42 sources, each with a DOI or URL
+* **154 claims** about 20 cultivated species on 56 substrates, from 42 sources, each with a DOI or URL
 * **Every claim graded**, from E1 (replicated trial with statistics) to E5 (extrapolation, never presented as a finding), and **classed** as culinary, potency or fruiting, each graded separately
 * **21 sources re-read against the originals**, and [12 corrections](docs/corrections.md) to the farm's own earlier reports
 * **An audit of the farm's planting plan** for taste, potency and fruiting
@@ -19,7 +19,7 @@ The farm sells on **culinary quality** and **chemical potency** (β-glucan, ergo
 
 ## What the evidence says
 
-**The headline: nobody has compared taste or potency between named log woods.** For the 20 species × 11 woods this farm can get, only **1 of 220 cells** has any culinary evidence (the farm's own carrot eringi pilot) and only **1 of 220** has any potency evidence (reishi from ume). Fruiting evidence covers 27 of 220 ([`results/gaps.md`](results/gaps.md)). Every wood choice the farm makes for taste is, so far, untested.
+**The headline: nobody has compared taste or potency between named log woods.** For the 20 species × 11 woods this farm can get, only **2 of 220 cells** have any culinary evidence, both the farm's own unblinded pilots (carrot eringi, konara shiitake), and only **1 of 220** has any potency evidence (reishi from ume). Fruiting evidence covers 27 of 220 ([`results/gaps.md`](results/gaps.md)). Every wood choice the farm makes for taste is, so far, untested by a controlled trial.
 
 **What *is* known about quality and substrate** ([`docs/quality-methods.md`](docs/quality-methods.md) §6):
 
@@ -36,8 +36,8 @@ The farm sells on **culinary quality** and **chemical potency** (β-glucan, ergo
 | Supported | 0 | 1 (reishi on ume) | 11 |
 | Contradicted | 0 | 1 (Cordyceps on silkworm: lowest cordycepin) | 1 (kikurage on konara) |
 | Mixed evidence | 0 | 0 | 1 (kikurage on cherry) |
-| Farm pilot only | 1 (eringi on carrot) | 0 | 1 |
-| Hypothesis or no evidence | 41 | 40 | 28 |
+| Farm pilot only | 2 (eringi on carrot, shiitake on konara) | 0 | 1 |
+| Hypothesis or no evidence | 40 | 40 | 28 |
 
 * **Kikurage on konara is contradicted for fruiting.** Kunugi gave almost nothing in every Saga batch, and Aomori ranked konara last of three woods, while akamegashiwa (アカメガシワ) and dogwood (ミズキ) were among the best. (E2) → [P03](protocols/P03-kikurage-wood-trial.md)
 * **Hornbeam (シデ類) is rated best (◎) for nameko and kuritake** and good for shiitake. The farm already has access to it. (E3)

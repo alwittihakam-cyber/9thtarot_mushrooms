@@ -28,6 +28,12 @@ The first hana donko on konara was reported on 2026-10-30 (OBS-04).
 
 The grower reports hana donko on **3 of 3** flushes managed this way (reported 2026-11-19).
 
+## Later flush, reported 2026-12-02
+
+* **Form.** Donko (thick, closed caps). The largest was picked early, before the gills had fully shown, so it did not develop the full inrolled underside.
+* **Taste (grower's note, unblinded).** All of them tasted mild, not an overpowering shiitake taste, with a great meaty texture and great umami.
+* No weights are recorded, by the project's outcomes rule.
+
 ## What it does and does not show
 
 * **It shows** that the method has repeatedly produced hana donko on the grower's konara logs.
